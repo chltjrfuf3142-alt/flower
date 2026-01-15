@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LILY의 꽃가게</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root { --flower-pink: #ff85a1; --soft-green: #f0f4f1; }
+        body { font-family: 'Apple SD Gothic Neo', sans-serif; background-color: var(--soft-green); }
+        .navbar { background-color: white; border-bottom: 1px solid #eee; }
+        .hero { 
+            background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), 
+                        url('https://images.unsplash.com/photo-1519306042166-2a6b2479e50d?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover; padding: 100px 0; text-align: center;
+        }
+        .flower-card { border: none; border-radius: 15px; transition: 0.3s; overflow: hidden; }
+        .flower-card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .btn-flower { background-color: var(--flower-pink); color: white; border-radius: 25px; border: none; padding: 10px 25px; }
+        .btn-flower:hover { background-color: #ff6b8e; color: white; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+    <img src="../static/ice.jpg" alt="">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/WP-q3kB64ao?si=yizqVHT9pJXx2ENs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div class="container">
+        <a class="navbar-brand fw-bold text-danger" href="/">LILY의 꽃가게</a>
+        <div class="d-flex">
+            <ul class="navbar-nav flex-row gap-3">
+                <li class="nav-item"><a class="nav-link" href="/">홈</a></li>
+                <li class="nav-item"><a class="nav-link" href="javascript:history.back()">뒤로가기</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">★ 즐겨찾기</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="container">
+        <h1 class="display-3 fw-bold mb-4">당신의 일상에 <span class="text-danger">꽃</span>을 더하세요</h1>
+        <p class="lead mb-5">LILY의 꽃가게는 정성을 다해 가장 싱싱한 꽃만을 전해드립니다.</p>
+        <a href="/flowers" class="btn btn-flower btn-lg">꽃 종류 보러가기</a>
+    </div>
+</header>
+
+<div class="container py-5">
+    <h2 class="text-center mb-5">오늘의 추천 꽃</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card flower-card">
+                <img src="https://images.unsplash.com/photo-1554631221-f9603e68076a?auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="백합">
+                <div class="card-body text-center">
+                    <h5 class="card-title">백합 (Lily)</h5>
+                    <p class="card-text text-muted">순결과 변함없는 사랑의 상징</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card flower-card">
+                <img src="https://images.unsplash.com/photo-1496062031456-07b8f162a322?auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="장미">
+                <div class="card-body text-center">
+                    <h5 class="card-title">장미 (Rose)</h5>
+                    <p class="card-text text-muted">열정적인 사랑의 붉은 빛</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card flower-card">
+                <img src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="튤립">
+                <div class="card-body text-center">
+                    <h5 class="card-title">튤립 (Tulip)</h5>
+                    <p class="card-text text-muted">사랑의 고백을 전하는 아름다움</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
